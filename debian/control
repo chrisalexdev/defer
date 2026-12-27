@@ -1,0 +1,15 @@
+Source: defer
+Section: libdevel
+Priority: optional
+Maintainer: chrisalex82 <pro.chrisalex@gmail.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/kbinani/defer
+Rules-Requires-Root: no
+
+Package: libdefer-dev
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends}
+Description: Go-style defer scope guard utility for C++20
+ Header-only C++ library by kbinani providing Go-style defer statements.
